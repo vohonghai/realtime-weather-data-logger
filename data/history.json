@@ -251678,5 +251678,16 @@
     "timestamp": 1797765235,
     "uSv": 0.225,
     "fetched_at": "2026-12-20T11:13:58.247688"
+  },
+  {
+    "counts": 32,
+    "cps": 0.68,
+    "humidity": 57.51,
+    "localTime": "20/12/2026 23:10:06",
+    "stationName": "ReWes-I89",
+    "temperature": 31,
+    "timestamp": 1797783006,
+    "uSv": 0.314,
+    "fetched_at": "2026-12-20T16:10:07.948182"
   }
 ]
